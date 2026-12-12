@@ -91,6 +91,7 @@ Candidate gateways: Paymob or Kashier (cards and wallets), InstaPay, and Fawry f
 ## Structure · الهيكل
 ```
 web/index.html   # interactive prototype · النموذج التفاعلي
+docs/backend.md  # Supabase backend · الخلفية
 docs/            # product docs · وثائق المنتج
 ```
 
