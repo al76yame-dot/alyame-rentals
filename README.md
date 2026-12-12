@@ -23,7 +23,8 @@
 - حجز مباشر مع حساب الإجمالي تلقائياً.
 - **دفع داخل التطبيق:** عربون 30% عبر بطاقة أو محفظة (Vodafone Cash) أو InstaPay أو فوري، والباقي عند الوصول.
 - **دفع خارج التطبيق:** نقداً أو تحويلاً عند الوصول، ويؤكده المالك داخل التطبيق.
-- واجهة المالك: متابعة الحجوزات وتأكيد استلام الدفعات.
+- واجهة المالك: متابعة الحجوزات وتأكيد الدفعات، وإضافة وحدة برفع **5 إلى 25 صورة** مع اختيار صورة الغلاف.
+- **مراجعة الإدارة:** لا تُنشر أي وحدة قبل مراجعة صورها وترخيصها واعتمادها.
 - واجهة عربية RTL بالكامل، مع خطة لدعم الإنجليزية.
 
 ### الحالة الحالية
@@ -61,7 +62,8 @@ Cairo only: **Nasr City, New Cairo (Tagamoa), Al-Rehab, Madinaty**.
 - Direct booking with automatic totals.
 - **In-app payment:** 30% deposit by card, wallet (Vodafone Cash), InstaPay or Fawry; balance on arrival.
 - **Outside-app payment:** cash or transfer on arrival, confirmed by the owner in the app.
-- Owner view: track bookings and confirm received payments.
+- Owner view: track bookings, confirm payments, and add a unit with **5–25 photos** and a cover image.
+- **Admin review:** no unit is published before its photos and licence are reviewed and approved.
 - Full RTL Arabic UI, English planned.
 
 ### Current status
